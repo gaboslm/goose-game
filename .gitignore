@@ -1,0 +1,74 @@
+# ----------------------------------------------------------------------
+# Gradle
+# ----------------------------------------------------------------------
+.gradle/
+build/
+# Ignore Gradle GUI config
+gradle-app.setting
+# Avoid ignoring Gradle wrapper jar file (.jar files are ignored below)
+!gradle/wrapper/gradle-wrapper.jar
+
+# ----------------------------------------------------------------------
+# Java
+# ----------------------------------------------------------------------
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs (HotSpot)
+hs_err_pid*
+replay_pid*
+
+# ----------------------------------------------------------------------
+# LWJGL / Game Development Specific
+# ----------------------------------------------------------------------
+# Ignore extracted native libraries (if your build script places them here)
+natives/
+native/
+# Ignore runtime generated logs or crash reports in your execution directory
+run/logs/
+run/crash-reports/
+
+# ----------------------------------------------------------------------
+# IntelliJ IDEA
+# ----------------------------------------------------------------------
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ----------------------------------------------------------------------
+# Eclipse
+# ----------------------------------------------------------------------
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+
+# ----------------------------------------------------------------------
+# VS Code
+# ----------------------------------------------------------------------
+.vscode/
+
+# ----------------------------------------------------------------------
+# OS / Environment Files
+# ----------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
